@@ -20,7 +20,7 @@ colorama==0.4.6
 crcmod==1.7
 cryptography==50.0.2
 esp-pylib==1.2.1
-esphome==2026.12.0
+esphome==2026.12.1
 esphome-glyphsets==0.2.1
 esptool==5.7.0
 filelock==4.3.2
