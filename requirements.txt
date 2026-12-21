@@ -3,7 +3,7 @@ aiohappyeyeballs==2.7.1
 ajsonrpc==1.2.0
 annotated-types==0.8.0
 anyio==4.16.0
-argcomplete==3.9.1
+argcomplete==3.9.3
 async_interrupt==1.2.2
 backports.zstd==1.8.1
 bleak==3.1.0
@@ -20,7 +20,7 @@ colorama==0.4.6
 crcmod==1.7
 cryptography==50.0.2
 esp-pylib==1.2.1
-esphome==2026.12.1
+esphome==2026.12.2
 esphome-glyphsets==0.2.1
 esptool==5.7.0
 filelock==4.3.2
@@ -42,7 +42,7 @@ paho-mqtt==2.2.0
 pillow==13.0.0
 platformdirs==4.14.9
 platformio==6.2.0
-protobuf==7.37.0
+protobuf==7.37.1
 psutil==7.2.2
 puremagic==2.3.0
 py7zr==1.1.4
@@ -71,7 +71,7 @@ ruamel.yaml.clib==0.2.15
 semantic-version==2.10.0
 smp==4.3.0
 smpclient==7.4.0
-starlette==1.10.0
+starlette==1.11.2
 tabulate==0.10.0
 texttable==1.7.5
 typing-inspection==0.4.5
